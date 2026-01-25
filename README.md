@@ -19,7 +19,8 @@ Apaixonado por tecnologia, dados e soluções com <strong>Python, SQL e Machine 
 
 <h3 align="left">📫 Conecte-se comigo</h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=00F7FF)](gmailto:rafaelalvesdossantosx@gmail.com)
+📧 <a href="mailto:rafaelalvesdossantosx@gmail.com">rafaelalvesdossantosx@gmail.com</a>
+
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=00F7FF)](https://www.linkedin.com/in/rafaelalvesxdatabase/)
 [![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github&logoColor=00F7FF)](https://github.com/Rafael0314)
 
