@@ -1,8 +1,7 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=600&lines=⊹+Olá%2C+eu+me+chamo+Rafael+Alves+⊹;Estudante+de+Big+Data+e+IA;Bem-vindo+ao+meu+GitHub!" alt="Typing SVG">
-  </a>
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Ola%2C+eu+me+chamo+Rafael+Alves" />
+</p>
+
 
 #
 
