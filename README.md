@@ -6,9 +6,9 @@
 #
 
 <p align="center">
-Sou <strong>Rafael Alves</strong>, tenho 21 anos e sou de <strong>Diadema – SP</strong>.<br>
-Curso <strong>Big Data e Inteligência Analítica</strong> (5º semestre – conclusão em Julho/2026).<br>
-Busco <strong>estágio ou efetivação</strong> nas áreas de <strong>Ciência de Dados, Análise de Dados ou Back-End</strong>.
+Sou <strong>Rafael Alves</strong>, tenho 21 anos e sou de <strong>Diadema – SP </strong>.<br>
+Curso <strong> Big Data e Inteligência Analítica </strong> (5º semestre – conclusão em Julho/2026).<br>
+Busco <strong>estágio ou efetivação</strong> nas áreas de <strong>Ciência de Dados, Análise de Dados ou Back-End </strong>.
 <br><br>
 Apaixonado por tecnologia, dados e soluções com <strong>Python, SQL e Machine Learning</strong>.
 </p>
