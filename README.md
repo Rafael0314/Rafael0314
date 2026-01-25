@@ -120,3 +120,15 @@ img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/link
 🔗 **LinkedIn:** https://www.linkedin.com/in/rafaelalvesxdatabase  
 🔗 **GitHub:** https://github.com/Rafael0314  
 
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Rafael0314/Rafael0314/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Rafael0314/Rafael0314/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation"
+    src="https://raw.githubusercontent.com/Rafael0314/Rafael0314/output/github-contribution-grid-snake.svg">
+</picture>
+
+<br><br>
+
+
