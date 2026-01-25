@@ -76,27 +76,11 @@ Apaixonado por tecnologia, dados e soluções com <strong>Python, SQL e Machine 
 
 <p align="center">
   <a href="https://github.com/Rafael0314?tab=repositories&sort=stargazers">
-    <img 
-      alt="Total de estrelas" 
-      title="Total de estrelas GitHub" 
-      src="https://custom-icon-badges.demolab.com/github/stars/Rafael0314?color=00F7FF&style=for-the-badge&labelColor=000&logo=star&label=Estrelas" 
-    />
+    <img src="https://custom-icon-badges.demolab.com/github/stars/Rafael0314?style=for-the-badge&color=00F7FF&labelColor=000&logo=star&label=Estrelas" />
   </a>
 
   <a href="https://github.com/Rafael0314">
-    <img 
-      alt="Seguidores" 
-      title="Me siga no GitHub" 
-      src="https://custom-icon-badges.demolab.com/github/followers/Rafael0314?color=00F7FF&labelColor=000&style=for-the-badge&logo=github&label=Seguidores" 
-    />
-  </a>
-
-  <a href="https://github.com/Rafael0314?tab=repositories">
-    <img 
-      alt="Repositórios" 
-      title="Repositórios públicos" 
-      src="https://custom-icon-badges.demolab.com/github/repos/Rafael0314?color=00F7FF&labelColor=000&style=for-the-badge&logo=repo&label=Repositórios" 
-    />
+    <img src="https://custom-icon-badges.demolab.com/github/followers/Rafael0314?style=for-the-badge&color=00F7FF&labelColor=000&logo=github&label=Seguidores" />
   </a>
 </p>
 
