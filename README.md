@@ -1,4 +1,4 @@
-# 👨🏻‍💻 Rafael Alves — Desenvolvedor Back-End | Data & Analytics
+ Rafael Alves — Desenvolvedor Back-End | Data & Analytics
 
 Sou Rafael Alves, tenho 21 anos, sou de São Paulo / Diadema e atualmente curso **Big Data e Inteligência Analítica (5° semestre – conclusão em Julho/2026)**.  
 Busco **estágio ou efetivação** na área de **Ciência de Dados, Análise de Dados ou Desenvolvimento Back-End**.
