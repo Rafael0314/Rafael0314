@@ -1,3 +1,20 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?
+    font=Fira+Code
+    &size=28
+    &pause=1000
+    &color=00F7FF
+    &center=true
+    &vCenter=true
+    &width=600
+    &lines=Olá%2C+eu+me+chamo+Rafael+Alves"
+    alt="Typing SVG" />
+</p>
+
+ 
+ 
+ 
+ 
  Rafael Alves — Desenvolvedor Back-End | Data & Analytics
 
 Sou Rafael Alves, tenho 21 anos, sou de São Paulo / Diadema e atualmente curso **Big Data e Inteligência Analítica (5° semestre – conclusão em Julho/2026)**.  
